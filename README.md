@@ -21,7 +21,9 @@
 <td width="50%" align="left">
 
 -🎓 BT (Hons) in ICT Undergraduate.
+
 -🤖 Passionate about Artificial Intelligence & Machine Learning.
+
 -💻 Interested in Python Programming & Problem Solving.
 -🌱 Currently learning AI/ML from the fundamentals.
 -📊 Exploring Mathematics, Statistics & Data Science.
@@ -73,10 +75,13 @@
 ---
 
 ## 📊 GitHub Goals
+-🎯 Build a strong foundation in Python Programming
+-🧠 Understand Artificial Intelligence & Machine Learning
+-📚 Improve Mathematics and Statistics knowledge
+-🤖 Build real-world AI/ML projects
+-🔬 Explore Deep Learning and AI Research
+-🚀 Become a Professional AI/ML Engineer
 
-- ✅ Build a strong **Game Development portfolio**  
-- ✅ Improve **clean & readable code practices**  
-- ✅ Learn **industry-level development standards**
 
 ---
 
