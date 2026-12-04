@@ -45,29 +45,50 @@
 
 ## 🛠️ Tech Stack
 
-### 💻 Languages
-- C#  
-- JavaScript  
-- Python (Basic)
+###💻 Programming Languages
 
-### 🎮 Game & 3D
-- Unity (Learning)  
-- Unreal Engine (Learning)  
-- Three.js  
-- Blender (Basic)
+-Python (Learning)
+-Java
+-C#
+
+###🤖 AI & Machine Learning
+
+-Artificial Intelligence (Learning)
+
+-Machine Learning (Learning)
+
+-Deep Learning (Future Learning)
+
+-Data Science (Future Learning)
+
+###📊 Mathematics & Data
+
+-Mathematics for Machine Learning
+
+-Statistics (Learning)
+
+-Data Analysis (Future Learning)
 
 ### 🌐 Web & Tools
-- HTML5 / CSS3  
-- Git & GitHub  
-- VS Code
+-Git & GitHub
+
+-VS Code
+
+-Jupyter Notebook (Learning)
 
 ---
 
-## 🎮 Projects (Coming Soon)
+## 🚀 Projects (Coming Soon)
 
-- 🎲 Mini Games using Unity  
-- 🧊 3D Interactive Projects (Three.js)  
-- 🧠 University ICT Projects  
+-🤖 Beginner Python Projects
+
+-🧠 Artificial Intelligence Projects
+
+-📊 Data Analysis Projects
+
+-📈 Machine Learning Projects
+
+-🔬 Deep Learning Projects  
 
 ⚡ Repositories will be updated regularly as I build new projects.
 
