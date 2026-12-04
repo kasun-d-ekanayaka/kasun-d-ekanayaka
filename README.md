@@ -25,9 +25,13 @@
 -🤖 Passionate about Artificial Intelligence & Machine Learning.
 
 -💻 Interested in Python Programming & Problem Solving.
+
 -🌱 Currently learning AI/ML from the fundamentals.
+
 -📊 Exploring Mathematics, Statistics & Data Science.
+
 -🧠 Interested in Deep Learning and AI Research.
+
 -🎯 Goal: Become a Professional AI/ML Engineer.
 
 </td>
@@ -75,11 +79,16 @@
 ---
 
 ## 📊 GitHub Goals
--🎯 Build a strong foundation in Python Programming
--🧠 Understand Artificial Intelligence & Machine Learning
--📚 Improve Mathematics and Statistics knowledge
--🤖 Build real-world AI/ML projects
--🔬 Explore Deep Learning and AI Research
+-🎯 Build a strong foundation in Python Programming.
+
+-🧠 Understand Artificial Intelligence & Machine Learning.
+
+-📚 Improve Mathematics and Statistics knowledge.
+
+-🤖 Build real-world AI/ML projects.
+
+-🔬 Explore Deep Learning and AI Research.
+
 -🚀 Become a Professional AI/ML Engineer
 
 
