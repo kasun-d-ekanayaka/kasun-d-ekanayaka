@@ -45,13 +45,15 @@
 
 ## 🛠️ Tech Stack
 
-###💻 Programming Languages
+### 💻 Programming Languages
 
 -Python (Learning)
+
 -Java
+
 -C#
 
-###🤖 AI & Machine Learning
+### 🤖 AI & Machine Learning
 
 -Artificial Intelligence (Learning)
 
@@ -61,7 +63,7 @@
 
 -Data Science (Future Learning)
 
-###📊 Mathematics & Data
+### 📊 Mathematics & Data
 
 -Mathematics for Machine Learning
 
