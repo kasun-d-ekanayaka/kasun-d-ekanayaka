@@ -21,18 +21,12 @@
 <td width="50%" align="left">
 
 - 🎓 BT (Hons) in ICT Undergraduate.
-
--🤖 Passionate about Artificial Intelligence & Machine Learning.
-
--💻 Interested in Python Programming & Problem Solving.
-
--🌱 Currently learning AI/ML from the fundamentals.
-
--📊 Exploring Mathematics, Statistics & Data Science.
-
--🧠 Interested in Deep Learning and AI Research.
-
--🎯 Goal: Become a Professional AI/ML Engineer.
+- 🤖 Passionate about Artificial Intelligence & Machine Learning.
+- 💻 Interested in Python Programming & Problem Solving.
+- 🌱 Currently learning AI/ML from the fundamentals.
+- 📊 Exploring Mathematics, Statistics & Data Science.
+- 🧠 Interested in Deep Learning and AI Research.
+- 🎯 Goal: Become a Professional AI/ML Engineer.
 
 </td>
 <td width="35%" align="center">
@@ -47,50 +41,37 @@
 
 ### 💻 Programming Languages
 
--Python (Learning)
-
--Java
-
--C#
+- Python (Learning)
+- Java
+- C#
 
 ### 🤖 AI & Machine Learning
 
--Artificial Intelligence (Learning)
-
--Machine Learning (Learning)
-
--Deep Learning (Future Learning)
-
--Data Science (Future Learning)
+- Artificial Intelligence (Learning)
+- Machine Learning (Learning)
+- Deep Learning (Future Learning)
+- Data Science (Future Learning)
 
 ### 📊 Mathematics & Data
 
--Mathematics for Machine Learning
-
--Statistics (Learning)
-
--Data Analysis (Future Learning)
+- Mathematics for Machine Learning
+- Statistics (Learning)
+- Data Analysis (Future Learning)
 
 ### 🌐 Web & Tools
--Git & GitHub
-
--VS Code
-
--Jupyter Notebook (Learning)
+- Git & GitHub
+- VS Code
+- Jupyter Notebook (Learning)
 
 ---
 
 ## 🚀 Projects (Coming Soon)
 
--🤖 Beginner Python Projects
-
--🧠 Artificial Intelligence Projects
-
--📊 Data Analysis Projects
-
--📈 Machine Learning Projects
-
--🔬 Deep Learning Projects  
+- 🤖 Beginner Python Projects
+- 🧠 Artificial Intelligence Projects
+- 📊 Data Analysis Projects
+- 📈 Machine Learning Projects
+- 🔬 Deep Learning Projects  
 
 ⚡ Repositories will be updated regularly as I build new projects.
 
@@ -102,17 +83,12 @@
 ---
 
 ## 📊 GitHub Goals
--🎯 Build a strong foundation in Python Programming.
-
--🧠 Understand Artificial Intelligence & Machine Learning.
-
--📚 Improve Mathematics and Statistics knowledge.
-
--🤖 Build real-world AI/ML projects.
-
--🔬 Explore Deep Learning and AI Research.
-
--🚀 Become a Professional AI/ML Engineer
+- 🎯 Build a strong foundation in Python Programming.
+- 🧠 Understand Artificial Intelligence & Machine Learning.
+- 📚 Improve Mathematics and Statistics knowledge.
+- 🤖 Build real-world AI/ML projects.
+- 🔬 Explore Deep Learning and AI Research.
+- 🚀 Become a Professional AI/ML Engineer.
 
 
 ---
