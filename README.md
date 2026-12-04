@@ -21,17 +21,11 @@
 <td width="50%" align="left">
 
 -🎓 BT (Hons) in ICT Undergraduate.
-
 -🤖 Passionate about Artificial Intelligence & Machine Learning.
-
 -💻 Interested in Python Programming & Problem Solving.
-
 -🌱 Currently learning AI/ML from the fundamentals.
-
 -📊 Exploring Mathematics, Statistics & Data Science.
-
 -🧠 Interested in Deep Learning and AI Research.
-
 -🎯 Goal: Become a Professional AI/ML Engineer.
 
 </td>
