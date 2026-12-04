@@ -15,15 +15,19 @@
 
 ---
 ## 🧠 About Me
-<table align="center">
-<tr border="none">
-<td width="50%" align="left">
+🎓 BT (Hons) in ICT Undergraduate
 
-- 🎓 BT (Hons) in ICT Undergraduate  
-- 🎮 Interested in **Game Development (Unity & Unreal Engine)**  
-- 💻 Enjoy coding, problem-solving & system design  
-- 🌱 Currently learning **C#, JavaScript, 3D Graphics**  
-- 🎯 Goal: Become a **Professional Game / Software Developer**
+🤖 Passionate about Artificial Intelligence & Machine Learning
+
+💻 Interested in Python Programming & Problem Solving
+
+🌱 Currently learning AI/ML from the fundamentals
+
+📊 Exploring Mathematics, Statistics & Data Science
+
+🧠 Interested in Deep Learning and AI Research
+
+🎯 Goal: Become a Professional AI/ML Engineer
 
 </td>
 <td width="35%" align="center">
