@@ -20,7 +20,7 @@
 <tr border="none">
 <td width="50%" align="left">
 
--🎓 BT (Hons) in ICT Undergraduate.
+- 🎓 BT (Hons) in ICT Undergraduate.
 
 -🤖 Passionate about Artificial Intelligence & Machine Learning.
 
